@@ -1,0 +1,17 @@
+{
+  "id": "tbsz",
+  "name": "TBSZ",
+  "version": "1.0.0",
+  "minGrodtVersion": "1.0.0",
+  "description": "Hungarian long-term investment accounts (tartós befektetési számla): marks an account as a TBSZ and follows its lock periods, locked sum, lock yield and the tax if broken today.",
+  "apiVersion": 2,
+  "collections": {
+    "tbsz": {
+      "indexed": { "accountId": "string", "collectionYear": "string" }
+    }
+  },
+  "accountPanel": "panel",
+  "navigation": {
+    "tbsz": { "label": "TBSZ", "view": "overview" }
+  }
+}
